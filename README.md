@@ -1,46 +1,43 @@
-# Awesome-ESG-Carbon-Emissions-Tracking
+![Awesome ESG & Carbon Emissions Tracking Banner](assets/banner.svg)
 
-## Top ESG & Carbon Emissions Tracking Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-ESG-Carbon-Emissions-Tracking/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-ESG-Carbon-Emissions-Tracking?style=social&color=white" alt="Repo Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌍 Awesome ESG & Carbon Emissions Tracking
 
+## 🌱 Top ESG & Carbon Emissions Tracking Ecosystem
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Scope 1, 2 & 3 GHG Carbon Accounting, Life Cycle Assessment (LCA), Grid Carbon-Intensity & Compute/Cloud Footprints, ESG Disclosures (CSRD/ISSB/SEC) & Supply-Chain Decarbonization*  
-
+**Curated List of Enterprise Carbon Accounting SaaS Platforms & Open-Source Sustainability GitHub Projects**  
+*Focused on Scope 1, 2 & 3 GHG Carbon Accounting, Life Cycle Assessment (LCA), Grid Carbon-Intensity & Cloud/AI Compute Footprints (GreenOps), ESG Disclosures (CSRD, ISSB, SEC, CDP, SEBI BRSR) & Supply-Chain Decarbonization*  
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **ESG & Carbon Emissions Tracking**. These sustainability platforms, carbon accounting engines, and telemetry tools empower enterprises to ingest utility, ERP, travel, and supplier data—calculating auditable Scope 1, 2, and 3 Greenhouse Gas (GHG) inventories, modeling product Life Cycle Assessments (LCA), optimizing grid-carbon compute scheduling, and generating regulatory ESG disclosures.
 
+**Examples** include Microsoft Sustainability Manager, Palantir Foundry Sustainability, Salesforce Net Zero Cloud, Watershed, Greenly, Persefoni, Sweep, Normative, Plan A, and Sinai Technologies.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **ESG & Carbon Emissions Tracking**. These sustainability platforms, carbon accounting engines, and telemetry tools empower enterprises to ingest utility, ERP, travel, and supplier data—calculating auditable Scope 1, 2, and 3 Greenhouse Gas (GHG) inventories, modeling product Life Cycle Assessments (LCA), optimizing grid-carbon compute scheduling, and generating regulatory ESG disclosures (CSRD, ISSB, CDP, SEBI BRSR).
-
-
-
-**Examples** include Palantir Carbon Emissions Tracking (Foundry Sustainability), Persefoni, Watershed, Sweep, Plan A, Greenly, Normative, Sinai Technologies, Salesforce Net Zero Cloud, and Microsoft Sustainability Manager (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, full-stack open-source carbon accounting & ESG reporting suites (Odoo/ERPNext Sustainability, CarbonInterface/OpenCarbon, Solar/Tracardi, Formbricks), Life Cycle Assessment (LCA) engines (OpenLCA, Brightway2), cloud/software/AI carbon trackers (Cloud Carbon Footprint, CodeCarbon, Kepler, Green Metrics Tool, Electricity Maps), and grid carbon-aware schedulers (Carbon Aware SDK) — ideal for sustainability directors, ESG data engineers, FinOps/GreenOps architects, and climate tech developers.
-
-
+**Open-source emphasis**: Includes major active projects for self-hosting, full-stack open-source carbon accounting & ESG reporting suites (Odoo, ERPNext, Grist, NocoDB, Formbricks), Life Cycle Assessment (LCA) engines (OpenLCA, Brightway2), cloud/software/AI carbon trackers (Cloud Carbon Footprint, CodeCarbon, Kepler, Scaphandre, Green Metrics Tool, Electricity Maps), and grid carbon-aware schedulers (Carbon Aware SDK, Impact Framework) — ideal for sustainability directors, ESG data engineers, FinOps/GreenOps architects, and climate tech developers.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Table of Contents
+## 📊 Sector Overview & Market Dynamics
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+The global **ESG & Carbon Accounting Software** market is estimated at **$20B–$25B+ in 2025–2026**, growing at **~20%+ CAGR** driven by mandatory climate disclosures (EU CSRD, ISSB, California SB 253) and Scope 3 supply-chain decarbonization mandates.  
+The sector is **moderately fragmented**: hyperscalers and enterprise ERP/CRM giants (Microsoft, Salesforce, Palantir) bundle sustainability modules into existing ecosystems, while specialized climate-tech platforms (Watershed, Persefoni, Sweep, Plan A, Greenly, Normative) compete on audit-grade GHG methodologies, industry-specific emission factor databases, and supplier engagement workflows rather than a single winner-take-all monopoly.
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,106 +54,76 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** <a href="https://github.com/grafana/grafana/stargazers"><img src="https://img.shields.io/github/stars/grafana/grafana?style=social&color=white" alt="GitHub stars"/></a>  
+  Industry-standard open-source observability and visualization suite widely used to build executive ESG, energy, and cloud carbon dashboards.
 
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source Airtable alternative empowering ESG analysts to maintain auditable GHG emission factor tables (EPA, DEFRA, IPCC), activity logs, and Scope 1–3 rollups.
 
-- **[OpenLCA (`GreenDelta/olca-app`)](https://github.com)**  
-
-  Flagship open-source Life Cycle Assessment (LCA) and sustainability modeling software engineered in Java for calculating detailed product carbon footprints, environmental impacts, and Scope 3 supply-chain emissions.
-
-
-
-- **[Brightway2 (`brightway-lca/brightway2`)](https://github.com)**  
-
-  Premier open-source Python framework for advanced Life Cycle Assessment (LCA) modeling, Monte Carlo uncertainty analysis, regionalized impact assessment, and programmatic supply-chain graphs.
-
-
-
-- **[Cloud Carbon Footprint (`cloud-carbon-footprint/cloud-carbon-footprint`)](https://github.com)**  
-
-  Leading open-source multi-cloud emissions measurement and analytics tool estimating energy usage (kWh) and metric tons of CO2e across AWS, Google Cloud, and Microsoft Azure billing data.
-
-
-
-- **[CodeCarbon (`mlco2/codecarbon`)](https://github.com)**  
-
-  Lightweight open-source Python package tracking real-time GPU, CPU, and RAM power consumption during AI/ML training and software execution, converting energy into regional grid CO2e emissions.
-
-
-
-- **[Kepler (`sustainable-computing-io/kepler` - Kubernetes Efficient Power Level Exporter)](https://github.com)**  
-
-  CNCF open-source eBPF telemetry exporter measuring real-time energy consumption (joules/watts) per Kubernetes pod, namespace, and node for Prometheus and Grafana GreenOps dashboards.
-
-
-
-- **[Green Software Foundation Carbon Aware SDK (`Green-Software-Foundation/carbon-aware-sdk`)](https://github.com)**  
-
-  Official open-source Web API and CLI enabling enterprises to shift batch compute jobs, CI/CD pipelines, and data workloads to times and cloud regions with the cleanest renewable grid intensity.
-
-
-
-- **[Green Metrics Tool (`green-coding-solutions/green-metrics-tool`)](https://github.com)**  
-
-  Comprehensive open-source software carbon-benchmarking suite measuring energy and CO2e footprints of containerized applications, web services, and CI/CD runs across their full lifecycle.
-
-
-
-- **[Electricity Maps Open Data (`electricitymaps/electricitymaps-contrib`)](https://github.com)**  
-
-  Global open-source grid carbon-intensity parsers and real-time electricity generation mix pipelines powering carbon-aware scheduling and Scope 2 location-based emissions calculations.
-
-
-
-- **[Climatiq / Open Emission Factors & `ec0lint` / `scaphandre` (`hubblo-org/scaphandre`)](https://github.com)**  
-
-  Open-source bare-metal and VM power-consumption metrology agent written in Rust exposing granular hardware watt telemetry to Prometheus, Riemann, and Warp10.
-
-
-
-- **[Solar (`solar-project` / `OpenCarbon`) & ERPNext Sustainability Extensions (`frappe/erpnext`)](https://github.com)**  
-
-  Open-source ERP accounting and procurement data models paired with custom sustainability doctypes to map general ledger spend, utility bills, fuel logs, and travel expenses into Scope 1–3 GHG ledgers.
-
-
-
-- **[Odoo Community Edition (`odoo/odoo` - Expenses, Fleet, Purchase & Fleet Carbon)](https://github.com)**  
-
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"/></a>  
   Modular open-source enterprise suite tracking corporate fleet fuel consumption, employee business travel, utility bills, and supplier procurement data for automated GHG inventory rollups.
 
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source ERP accounting and procurement data models paired with custom sustainability doctypes to map general ledger spend, utility bills, fuel logs, and travel expenses into Scope 1–3 GHG ledgers.
 
+- **[TimescaleDB (`timescale/timescaledb`)](https://github.com/timescale/timescaledb)** <a href="https://github.com/timescale/timescaledb/stargazers"><img src="https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white" alt="GitHub stars"/></a>  
+  High-performance open-source time-series database built on PostgreSQL for storing high-frequency utility meter, fleet telematics, and cloud carbon metrics.
 
-- **[OpenEEmeter (`openeemeter/eemeter`)](https://github.com)**  
-
-  Linux Foundation LF Energy open-source Python library implementing standardized CalTRACK methods for measuring building energy efficiency savings and avoided carbon emissions.
-
-
-
-- **[Grid Singularity / Open-Source Microgrid & Energy (`gridsingularity/gsy-e`)](https://github.com)**  
-
-  Open-source transactive energy and renewable microgrid simulation platform modeling peer-to-peer solar/battery dispatch and Scope 2 renewable energy matching (24/7 CFE).
-
-
-
-- **[ThingsBoard Community Edition (`thingsboard/thingsboard`)](https://github.com)**  
-
+- **[ThingsBoard Community Edition (`thingsboard/thingsboard`)](https://github.com/thingsboard/thingsboard/stargazers"><img src="https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white" alt="GitHub stars"/></a>  
   Comprehensive open-source Industrial IoT platform ingesting real-time facility smart-meter kWh, natural gas flow, refrigerant leaks, and smokestack CEMS telemetry for automated Scope 1 & 2 tracking.
 
+- **[Formbricks (`formbricks/formbricks`)](https://github.com/formbricks/formbricks)** <a href="https://github.com/formbricks/formbricks/stargazers"><img src="https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source survey and data collection platform used by sustainability teams to gather Scope 3 employee commuting surveys and primary supplier ESG questionnaires.
 
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** <a href="https://github.com/gristlabs/grist-core/stargazers"><img src="https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white" alt="GitHub stars"/></a>  
+  Modern open-source relational spreadsheet-database hybrid for maintaining auditable GHG emission factor tables, activity logs, and Scope 1–3 calculations.
 
-- **[TimescaleDB (`timescale/timescaledb`) & Grafana (`grafana/grafana`)](https://github.com)**  
+- **[Electricity Maps Open Data (`electricitymaps/electricitymaps-contrib`)](https://github.com/electricitymaps/electricitymaps-contrib)** <a href="https://github.com/electricitymaps/electricitymaps-contrib/stargazers"><img src="https://img.shields.io/github/stars/electricitymaps/electricitymaps-contrib?style=social&color=white" alt="GitHub stars"/></a>  
+  Global open-source grid carbon-intensity parsers and real-time electricity generation mix pipelines powering carbon-aware scheduling and Scope 2 location-based emissions calculations.
 
-  Industry-standard open-source time-series database and visualization suite storing high-frequency utility meter, fleet telematics, and cloud carbon metrics with executive ESG dashboards.
+- **[Scaphandre (`hubblo-org/scaphandre`)](https://github.com/hubblo-org/scaphandre)** <a href="https://github.com/hubblo-org/scaphandre/stargazers"><img src="https://img.shields.io/github/stars/hubblo-org/scaphandre?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source bare-metal and VM power-consumption metrology agent written in Rust exposing granular hardware watt telemetry to Prometheus, Riemann, and Warp10.
 
+- **[CodeCarbon (`mlco2/codecarbon`)](https://github.com/mlco2/codecarbon)** <a href="https://github.com/mlco2/codecarbon/stargazers"><img src="https://img.shields.io/github/stars/mlco2/codecarbon?style=social&color=white" alt="GitHub stars"/></a>  
+  Lightweight open-source Python package tracking real-time GPU, CPU, and RAM power consumption during AI/ML training and software execution, converting energy into regional grid CO2e emissions.
 
+- **[Kepler (`sustainable-computing-io/kepler`)](https://github.com/sustainable-computing-io/kepler)** <a href="https://github.com/sustainable-computing-io/kepler/stargazers"><img src="https://img.shields.io/github/stars/sustainable-computing-io/kepler?style=social&color=white" alt="GitHub stars"/></a>  
+  CNCF open-source eBPF telemetry exporter measuring real-time energy consumption (joules/watts) per Kubernetes pod, namespace, and node for Prometheus and Grafana GreenOps dashboards.
 
-- **[Formbricks (`formbricks/formbricks`) & LimeSurvey (`LimeSurvey/LimeSurvey`)](https://github.com)**  
+- **[Cloud Carbon Footprint (`cloud-carbon-footprint/cloud-carbon-footprint`)](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint)** <a href="https://github.com/cloud-carbon-footprint/cloud-carbon-footprint/stargazers"><img src="https://img.shields.io/github/stars/cloud-carbon-footprint/cloud-carbon-footprint?style=social&color=white" alt="GitHub stars"/></a>  
+  Leading open-source multi-cloud emissions measurement and analytics tool estimating energy usage (kWh) and metric tons of CO2e across AWS, Google Cloud, and Microsoft Azure billing data.
 
-  Open-source survey and data collection platforms widely used by sustainability teams to gather Scope 3 employee commuting surveys and primary supplier ESG questionnaires.
+- **[Green Software Foundation Carbon Aware SDK (`Green-Software-Foundation/carbon-aware-sdk`)](https://github.com/Green-Software-Foundation/carbon-aware-sdk)** <a href="https://github.com/Green-Software-Foundation/carbon-aware-sdk/stargazers"><img src="https://img.shields.io/github/stars/Green-Software-Foundation/carbon-aware-sdk?style=social&color=white" alt="GitHub stars"/></a>  
+  Official open-source Web API and CLI enabling enterprises to shift batch compute jobs, CI/CD pipelines, and data workloads to times and cloud regions with the cleanest renewable grid intensity.
 
+- **[OpenLCA (`GreenDelta/olca-app`)](https://github.com/GreenDelta/olca-app)** <a href="https://github.com/GreenDelta/olca-app/stargazers"><img src="https://img.shields.io/github/stars/GreenDelta/olca-app?style=social&color=white" alt="GitHub stars"/></a>  
+  Flagship open-source Life Cycle Assessment (LCA) and sustainability modeling software engineered in Java for calculating detailed product carbon footprints, environmental impacts, and Scope 3 supply-chain emissions.
 
+- **[Green Metrics Tool (`green-coding-solutions/green-metrics-tool`)](https://github.com/green-coding-solutions/green-metrics-tool)** <a href="https://github.com/green-coding-solutions/green-metrics-tool/stargazers"><img src="https://img.shields.io/github/stars/green-coding-solutions/green-metrics-tool?style=social&color=white" alt="GitHub stars"/></a>  
+  Comprehensive open-source software carbon-benchmarking suite measuring energy and CO2e footprints of containerized applications, web services, and CI/CD runs across their full lifecycle.
 
-- **[Grist (`gristlabs/grist-core`) & NocoDB (`nocodb/nocodb`)](https://github.com)**  
+- **[OpenEEmeter (`openeemeter/eemeter`)](https://github.com/openeemeter/eemeter)** <a href="https://github.com/openeemeter/eemeter/stargazers"><img src="https://img.shields.io/github/stars/openeemeter/eemeter?style=social&color=white" alt="GitHub stars"/></a>  
+  Linux Foundation LF Energy open-source Python library implementing standardized CalTRACK methods for measuring building energy efficiency savings and avoided carbon emissions.
 
-  Modern open-source relational spreadsheet-database hybrids empowering ESG analysts to maintain auditable GHG emission factor tables (EPA, DEFRA, IPCC, CEA India), activity logs, and Scope 1–3 rollups.
+- **[Green Software Foundation Impact Framework (`Green-Software-Foundation/if`)](https://github.com/Green-Software-Foundation/if)** <a href="https://github.com/Green-Software-Foundation/if/stargazers"><img src="https://img.shields.io/github/stars/Green-Software-Foundation/if?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source composable framework for modeling, measuring, and auditing software carbon intensity (SCI) and environmental impacts across cloud, edge, and on-prem workloads.
+
+- **[Brightway2 (`brightway-lca/brightway2`)](https://github.com/brightway-lca/brightway2)** <a href="https://github.com/brightway-lca/brightway2/stargazers"><img src="https://img.shields.io/github/stars/brightway-lca/brightway2?style=social&color=white" alt="GitHub stars"/></a>  
+  Premier open-source Python framework for advanced Life Cycle Assessment (LCA) modeling, Monte Carlo uncertainty analysis, regionalized impact assessment, and programmatic supply-chain graphs.
+
+- **[Grid Singularity (`gridsingularity/gsy-e`)](https://github.com/gridsingularity/gsy-e)** <a href="https://github.com/gridsingularity/gsy-e/stargazers"><img src="https://img.shields.io/github/stars/gridsingularity/gsy-e?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source transactive energy and renewable microgrid simulation platform modeling peer-to-peer solar/battery dispatch and Scope 2 renewable energy matching (24/7 CFE).
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-ESG-Carbon-Emissions-Tracking&type=Date)](https://star-history.com/#ishandutta2007/Awesome-ESG-Carbon-Emissions-Tracking&Date)
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, include official links, and follow the existing formatting.
+
+## ⚠️ Disclaimer
+
+This repository is a curated community resource for informational purposes only. Pricing, valuations, and star counts are subject to change; please verify details on official vendor websites and GitHub repositories.
