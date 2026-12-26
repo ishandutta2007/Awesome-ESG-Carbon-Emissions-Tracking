@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Carbon Emissions Tracking (Foundry Sustainability)](https://palantir.com)**  
-
-  Enterprise sustainability and decarbonization operating layer integrating ERP, supply-chain, and IoT operational data into a semantic Ontology for real-time Scope 1–3 emissions tracking and reduction modeling.
-
-
-
-- **[Persefoni](https://persefoni.com)**  
-
-  AI-powered climate management and carbon accounting SaaS built on PCAF and GHG Protocol standards offering audit-grade Scope 1, 2, and 3 reporting, investor disclosures, and AI anomaly checks.
-
-
-
-- **[Watershed](https://watershed.com)**  
-
-  Enterprise climate platform combining automated supplier emissions modeling, granular Scope 3 supply-chain analytics, CSRD/ISSB audit-ready reporting, and vetted carbon removal procurement.
-
-
-
-- **[Sweep](https://sweep.net)**  
-
-  Network-based carbon and ESG data management platform enabling large enterprises to map complex multi-entity value chains, engage suppliers, and track science-based reduction targets (SBTi).
-
-
-
-- **[Plan A](https://plana.earth)**  
-
-  Corporate carbon accounting, decarbonization planning, and ESG reporting software certified by TÜV Rheinland for automated GHG calculations and EU CSRD/ESRS compliance.
-
-
-
-- **[Greenly](https://greenly.earth)**  
-
-  Accessible carbon accounting and ESG platform integrating directly with accounting, cloud, and travel systems to automate Scope 1–3 footprint assessments and supplier engagement.
-
-
-
-- **[Normative](https://normative.io)**  
-
-  Science-based carbon accounting engine utilizing comprehensive economic and physical emissions factor databases to calculate full value-chain Scope 3 emissions and regulatory disclosures.
-
-
-
-- **[Sinai Technologies](https://sinaitechnologies.com)**  
-
-  Enterprise decarbonization intelligence platform uniting GHG inventory management, internal carbon pricing, marginal abatement cost curves (MACC), and net-zero scenario modeling.
-
-
-
-- **[Salesforce Net Zero Cloud](https://salesforce.com)**  
-
-  Enterprise ESG management platform built on Salesforce uniting carbon accounting, supplier sustainability portals, waste/water tracking, and automated ESG disclosure authoring.
-
-
-
-- **[Microsoft Sustainability Manager (Microsoft Cloud for Sustainability)](https://microsoft.com)**  
-
-  Extensible cloud sustainability solution unifying ESG data ingestion, automated GHG emissions calculations, water/waste metrics, and CSRD/ISSB compliance scorecards.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Sustainability Manager](https://microsoft.com)** | Extensible cloud sustainability solution unifying ESG data ingestion, automated GHG emissions calculations, water/waste metrics, and CSRD/ISSB compliance scorecards. | $4,000/tenant/month (Essentials, ~$48,000/yr); $12,000–$14,400/tenant/month (Premium) | 30-day free trial (Premium edition features with automated data connectors & dashboards) | ~$3.4T–$3.5T market cap ($331.8B annual revenue) |
+| **[Palantir Carbon Emissions Tracking (Foundry Sustainability)](https://palantir.com)** | Enterprise sustainability and decarbonization operating layer integrating ERP, supply-chain, and IoT operational data into a semantic Ontology for real-time Scope 1–3 emissions tracking and reduction modeling. | Multi-year enterprise contracts (typically $1M+/yr; compute-based vCPU/GPU metrics) | No public free tier; time-bound discovery/evaluation packages up to 3 months or multi-day AIP Bootcamps | ~$450B–$500B market cap |
+| **[Salesforce Net Zero Cloud](https://salesforce.com)** | Enterprise ESG management platform built on Salesforce uniting carbon accounting, supplier sustainability portals, waste/water tracking, and automated ESG disclosure authoring. | $25/user/month (add-on, billed annually); Growth edition from ~$210,000/org/year | 30-day free trial (pre-loaded sample data, Scope 1–3 tracking, no credit card required) | ~$122B–$124B market cap |
+| **[Watershed](https://watershed.com)** | Enterprise climate platform combining automated supplier emissions modeling, granular Scope 3 supply-chain analytics, CSRD/ISSB audit-ready reporting, and vetted carbon removal procurement. | ~$20,000–$70,000+/year median ACV (up to $150,000–$250,000+ for multinationals) | No self-serve free tier or trial; guided enterprise demos & sample scope classifiers only | $1.8B valuation ($250M+ total funding) |
+| **[Greenly](https://greenly.earth)** | Accessible carbon accounting and ESG platform integrating directly with accounting, cloud, and travel systems to automate Scope 1–3 footprint assessments and supplier engagement. | ~$2,000–$4,000+/year (entry SMB packages) | No self-serve free plan or free trial; consultation/demo required | ~$280M–$330M+ est. valuation ($6.4M+ reported revenue, $75M+ raised) |
+| **[Persefoni](https://persefoni.com)** | AI-powered climate management and carbon accounting SaaS built on PCAF and GHG Protocol standards offering audit-grade Scope 1, 2, and 3 reporting, investor disclosures, and AI anomaly checks. | $55,000–$260,000+/year (Advanced tier, scaled by revenue band) | Persefoni Pro free forever ($0, single-user SMB, Scope 1–3 tracking, historical years & AI Copilot) | ~$300M valuation ($190M+ raised, ~$4M–$25M est. ARR) |
+| **[Sweep](https://sweep.net)** | Network-based carbon and ESG data management platform enabling large enterprises to map complex multi-entity value chains, engage suppliers, and track science-based reduction targets (SBTi). | Five-figure+ annual enterprise contracts (scoped by entities & data volume) | No self-serve free tier or free trial; custom sales demo & scoping required | $100M total funding ($73M Series B; valuation undisclosed) |
+| **[Normative](https://normative.io)** | Science-based carbon accounting engine utilizing comprehensive economic and physical emissions factor databases to calculate full value-chain Scope 3 emissions and regulatory disclosures. | Several thousand to five-figure+ USD/year (Essential & Premium tiers) | Free forever Business Carbon Calculator (for SMEs <50 employees & <€10M revenue, Scope 1–3 estimates) | $56M+ total funding (valuation undisclosed) |
+| **[Plan A](https://plana.earth)** | Corporate carbon accounting, decarbonization planning, and ESG reporting software certified by TÜV Rheinland for automated GHG calculations and EU CSRD/ESRS compliance. | Quote-based Essential, Pro & Enterprise tiers (mid-market/enterprise SaaS) | No self-serve free trial; demo booking required | ~$40M–$42M total funding ($10M+ est. ARR; acquired by Diginex Jan 2026) |
+| **[Sinai Technologies](https://sinaitechnologies.com)** | Enterprise decarbonization intelligence platform uniting GHG inventory management, internal carbon pricing, marginal abatement cost curves (MACC), and net-zero scenario modeling. | Quote-based enterprise contracts (scoped by modules, facilities & utility meters) | No self-serve free trial; guided product tours & regulatory consultations only | ~$65M–$75M earlier valuation (~$37M–$39.2M total funding) |
 
 
 
