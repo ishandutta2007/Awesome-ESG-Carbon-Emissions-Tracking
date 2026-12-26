@@ -118,11 +118,17 @@ The sector is **moderately fragmented**: hyperscalers and enterprise ERP/CRM gia
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-ESG-Carbon-Emissions-Tracking&type=Date)](https://star-history.com/#ishandutta2007/Awesome-ESG-Carbon-Emissions-Tracking&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-ESG-Carbon-Emissions-Tracking&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-ESG-Carbon-Emissions-Tracking&type=date&legend=top-left)
 
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, include official links, and follow the existing formatting.
+
+## ☕ Support
+
+Thank you for exploring **Awesome ESG & Carbon Emissions Tracking**! If you find this curated list helpful, please consider **starring** ⭐ the repository, **forking** 🍴 it, and **sharing** 📢 it with your network.
+
+If you'd like to support ongoing maintenance and curation, you can buy me a coffee via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) ☕.
 
 ## ⚠️ Disclaimer
 
